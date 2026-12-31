@@ -6,3 +6,5 @@
   Cache-Control: public, max-age=0, must-revalidate
 /services/
   Cache-Control: public, max-age=0, must-revalidate
+/services/networking/
+  Cache-Control: public, max-age=0, must-revalidate
