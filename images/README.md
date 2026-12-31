@@ -12,9 +12,16 @@ Upload a file with the exact name below into this `images/` folder. It appears o
 | m365.jpg | Photo above the M365 Check-Up checklist | 1600 x 1066 |
 | network-illustration.jpg | Illustration in the Services page heading | 1400 x 930 |
 | workstations.jpg | Workstation packages graphic on the Services page | 1774 x 887 |
+| networking-header-768 / 1200 / 1920.webp | Header background on the Networking page | 3 widths of the same photo |
+| network-rack-messy-640 / 1100.webp | "Does Your Network Look Like This?" on the Networking page | 2 widths of the same photo |
 | work-1.jpg | "Recent work" gallery, wide photo | 1600 x 1000 |
 | work-2.jpg | "Recent work" gallery, tall photo | 1000 x 1250 |
 | work-3.jpg | "Recent work" gallery, tall photo | 1000 x 1250 |
+
+### Networking page gallery (hidden)
+
+The gallery on `/services/networking/` is commented out until there are real project photos. Upload these files (1200 x 900 landscape, ideally under 200 KB each), then follow the note at "PROJECT GALLERY" in `services/networking/index.html`:
+`network-rack-before.jpg`, `network-rack-after.jpg`, `access-point-install.jpg`, `infrastructure-upgrade.jpg`.
 
 Text you can edit (not images):
 - The small ticket + "office status" cards in the heading: `index.html`, search "HEADING EXAMPLE CARDS".
